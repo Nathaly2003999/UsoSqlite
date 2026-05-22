@@ -1,4 +1,4 @@
-# 🚗 SISTEMA DE GESSTIÓN VEHÍCULAR (.NET MAUI + SQLite + Dapper)
+# 🚗 SISTEMA DE GESTIÓN VEHÍCULAR (.NET MAUI + SQLite + Dapper)
 
 Este proyecto es una aplicación móvil multiplataforma diseñada para la administración eficiente de **Clientes** y sus **Vehículos** asociados. Utiliza una arquitectura orientada a repositorios locales empleando **SQLite** como motor de base de datos y **Dapper** como micro-ORM para agilizar las consultas lógicas y optimizar el rendimiento.
 
