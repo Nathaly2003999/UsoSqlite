@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp_UsoSqlite.VehiculosPage"
+             Title="Vehículos"
+             BackgroundColor="#F3F4F6">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="15">
+
+            <!-- TITULO -->
+            <Frame CornerRadius="15"
+                   Padding="20"
+                   BackgroundColor="#2563EB"
+                   HasShadow="True">
+                <Label Text="Gestión de Vehículos"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="White"/>
+            </Frame>
+
+            <!-- ID VEHÍCULO -->
+            <Label Text="Id Vehículo" FontAttributes="Bold"/>
+            <Entry x:Name="txtIdVehiculo"
+                   Placeholder="Ingrese el Id"
+                   Keyboard="Numeric"
+                   BackgroundColor="White"/>
+
+            <!-- MARCA -->
+            <Label Text="Marca" FontAttributes="Bold"/>
+            <Entry x:Name="txtMarca"
+                   Placeholder="Toyota, Chevrolet..."
+                   BackgroundColor="White"/>
+
+            <!-- MODELO -->
+            <Label Text="Modelo" FontAttributes="Bold"/>
+            <Entry x:Name="txtModelo"
+                   Placeholder="Corolla, Spark..."
+                   BackgroundColor="White"/>
+
+            <!-- PLACA -->
+            <Label Text="Placa" FontAttributes="Bold"/>
+            <Entry x:Name="txtPlaca"
+                   Placeholder="ABC-1234"
+                   BackgroundColor="White"/>
+
+            <!-- AÑO -->
+            <Label Text="Año" FontAttributes="Bold"/>
+            <Entry x:Name="txtAnio"
+                   Placeholder="2025"
+                   Keyboard="Numeric"
+                   BackgroundColor="White"/>
+
+            <!-- ID CLIENTE -->
+            <Label Text="Id Cliente" FontAttributes="Bold"/>
+            <Entry x:Name="txtIdCliente"
+                   Placeholder="Cliente propietario"
+                   Keyboard="Numeric"
+                   BackgroundColor="White"/>
+
+            <!-- BOTONES OPERACIONES PRINCIPALES -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="Crear Vehículo"
+                        Clicked="btnCrear_Clicked"
+                        BackgroundColor="#16A34A"
+                        TextColor="White"
+                        CornerRadius="12"
+                        HeightRequest="50"/>
+
+                <Button Grid.Column="1"
+                        Text="Buscar Vehículo"
+                        Clicked="btnBuscar_Clicked"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="12"
+                        HeightRequest="50"/>
+            </Grid>
+
+            <!-- BOTONES MODIFICACIÓN -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="Actualizar"
+                        Clicked="btnActualizar_Clicked"
+                        BackgroundColor="#D97706"
+                        TextColor="White"
+                        CornerRadius="12"
+                        HeightRequest="50"/>
+
+                <Button Grid.Column="1"
+                        Text="Eliminar"
+                        Clicked="btnEliminar_Clicked"
+                        BackgroundColor="#DC2626"
+                        TextColor="White"
+                        CornerRadius="12"
+                        HeightRequest="50"/>
+            </Grid>
+
+            <!-- BOTÓN PARA VER TODOS -->
+            <Button Text="Ver Todos los Vehículos"
+                    Clicked="btnVerTodos_Clicked"
+                    BackgroundColor="#9C27B0"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    Margin="0,5,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

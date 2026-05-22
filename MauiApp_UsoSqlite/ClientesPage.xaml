@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp_UsoSqlite.ClientesPage"
+             Title="Gestión de Clientes">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="15">
+
+            <!-- Sección de Formulario (Entradas de texto) -->
+            <Entry x:Name="txtId"
+                   Placeholder="Id Cliente"
+                   Keyboard="Numeric"/>
+
+            <Entry x:Name="txtNombre"
+                   Placeholder="Nombre Completo"/>
+
+            <Entry x:Name="txtCedula"
+                   Placeholder="Cédula de Identidad"
+                   Keyboard="Numeric"/>
+
+            <Entry x:Name="txtTelefono"
+                   Placeholder="Número de Teléfono"
+                   Keyboard="Telephone"/>
+
+            <!-- Fila de operaciones principales (Crear y Buscar) -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="Crear Cliente"
+                        Clicked="btnCrear_Clicked"
+                        BackgroundColor="#2196F3"
+                        TextColor="White"/>
+
+                <Button Grid.Column="1"
+                        Text="Buscar Cliente"
+                        Clicked="btnBuscar_Clicked"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"/>
+            </Grid>
+
+            <!-- Fila de operaciones de modificación (Actualizar y Eliminar) -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="Actualizar"
+                        Clicked="btnActualizar_Clicked"
+                        BackgroundColor="#FFC107"
+                        TextColor="Black"/>
+
+                <Button Grid.Column="1"
+                        Text="Eliminar"
+                        Clicked="btnEliminar_Clicked"
+                        BackgroundColor="#F44336"
+                        TextColor="White"/>
+            </Grid>
+
+            <!-- Botón para refrescar y leer toda la base de datos -->
+            <Button Text="Ver Todos los Clientes"
+                    Clicked="btnLeerTodos_Clicked"
+                    BackgroundColor="#9C27B0"
+                    TextColor="White"
+                    Margin="0,5,0,10"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

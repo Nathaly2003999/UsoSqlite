@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MauiApp_UsoSqlite/MauiApp_UsoSqlite.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
